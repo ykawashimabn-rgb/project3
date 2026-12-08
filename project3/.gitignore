@@ -1,0 +1,16 @@
+# 秘密情報
+.env
+
+# Pythonのキャッシュ
+__pycache__/
+*.pyc
+
+# 仮想環境
+venv/
+.venv/
+
+# データベース
+db.sqlite3
+
+# Macの不要なファイル
+.DS_Store
