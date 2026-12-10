@@ -1,8 +1,19 @@
-{% for item in object_list %}
-<ul>
-    <li>{{item.title}}</li>
-    <li>{{item.text}}</li>
-    <li>{{item.category}}</li>
-    {{item.category}}
-</ul>
-{% endfor %}
+{% extends 'base.html' %}
+
+{% block title %} 書類一覧 {% endblock %}
+
+{% block content %}
+
+
+    {% for item in object_list %}
+    <div class="card" style="width: 18rem;">
+        <div class="card-body">
+            <h5 class="card-title">{{item.title}}</h5>
+            <p class="card-text">{{item.text}}</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+            <h6 class="card-title">{{item.category}}</h6>
+        </div>
+    </div>
+
+    {% endfor %}
+{% endblock content %}
